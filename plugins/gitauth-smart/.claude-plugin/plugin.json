@@ -1,7 +1,7 @@
 {
   "name": "gitauth-smart",
   "displayName": "gitauth-smart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Guards git pushes so they land under the GitHub account you intend, with no surprise contributors.",
   "author": {
     "name": "saladfade",

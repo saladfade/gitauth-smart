@@ -1,0 +1,16 @@
+{
+  "name": "gitauth-smart",
+  "displayName": "gitauth-smart",
+  "version": "1.0.0",
+  "description": "Guards git pushes so they land under the GitHub account you intend, with no surprise contributors.",
+  "author": {
+    "name": "saladfade",
+    "email": "plouzleandro@gmail.com",
+    "url": "https://github.com/saladfade"
+  },
+  "homepage": "https://github.com/saladfade/gitauth-smart",
+  "repository": "https://github.com/saladfade/gitauth-smart",
+  "license": "MIT",
+  "keywords": ["git", "github", "auth", "push", "safety", "agent"],
+  "agents": ["./agents/git-push-guard.md"]
+}

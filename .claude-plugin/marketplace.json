@@ -1,0 +1,14 @@
+{
+  "name": "Saladfade",
+  "owner": {
+    "name": "saladfade",
+    "url": "https://github.com/saladfade"
+  },
+  "plugins": [
+    {
+      "name": "gitauth-smart",
+      "source": "./plugins/gitauth-smart",
+      "description": "Stops Claude from pushing to the wrong GitHub account. Guards every push with an account/contributor check."
+    }
+  ]
+}

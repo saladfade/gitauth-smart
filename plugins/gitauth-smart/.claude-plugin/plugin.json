@@ -11,6 +11,5 @@
   "homepage": "https://github.com/saladfade/gitauth-smart",
   "repository": "https://github.com/saladfade/gitauth-smart",
   "license": "MIT",
-  "keywords": ["git", "github", "auth", "push", "safety", "agent"],
-  "agents": ["./agents/git-push-guard.md"]
+  "keywords": ["git", "github", "auth", "push", "safety", "agent"]
 }

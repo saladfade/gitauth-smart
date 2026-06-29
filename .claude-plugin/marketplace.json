@@ -1,5 +1,8 @@
 {
   "name": "Saladfade",
+  "metadata": {
+    "description": "Saladfade's Claude Code plugins — git/GitHub safety tooling."
+  },
   "owner": {
     "name": "saladfade",
     "url": "https://github.com/saladfade"
